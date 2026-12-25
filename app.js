@@ -16,7 +16,7 @@ function cardHTML(p){return '<article class="card rv in"><a class="cardimg" href
 
 document.addEventListener('DOMContentLoaded',function(){
  var b=document.getElementById('burger'),m=document.getElementById('menu');
- if(b&&m){b.onclick=function(){m.classList.add('open')};m.querySelector('.fechar').onclick=function(){m.classList.remove('open')};m.querySelectorAll('a').forEach(function(a){a.onclick=function(){m.classList.remove('open')}});addEventListener('keydown',function(e){if(e.key==='Escape')m.classList.remove('open')});}
+ if(b&&m){b.onclick=function(){m.classList.add('open');b.setAttribute('aria-expanded','true')};var fechar=function(){m.classList.remove('open');b.setAttribute('aria-expanded','false')};m.querySelector('.fechar').onclick=fechar;m.querySelectorAll('a').forEach(function(a){a.onclick=fechar});addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});}
  var slides=document.querySelectorAll('.hero .slide'),i=0;
  if(slides.length>1)setInterval(function(){slides[i].classList.remove('on');i=(i+1)%slides.length;slides[i].classList.add('on');},4200);
  document.querySelectorAll('.rail').forEach(function(r){
