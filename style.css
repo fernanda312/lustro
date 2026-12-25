@@ -135,3 +135,68 @@ main.pagina h1{font-family:Archivo,sans-serif;font-weight:900;text-transform:upp
 html,body{overflow-x:clip}
 header.solid .burger,header.pagina .burger{background:#d8ff3d;border-color:#141414}
 @media(max-width:760px){.hero2-word{display:none}.hero2-arc{width:52vw;height:52vw;border-width:20px;left:-30vw;bottom:-22vw}.hero2-copy h1{font-size:62px}}
+
+/* LUSTRO 3 — menor, sem zoom, alta qualidade */
+header{padding:12px 16px}.logo{font-size:17px}
+.burger{height:38px;padding:0 13px 0 9px;gap:7px;box-shadow:3px 3px 0 #141414}.burger b{font-size:9px;letter-spacing:.18em}
+.orbit{width:21px;height:21px;border-width:1.5px}.orbit i{width:5px;height:5px}
+.menu{padding:74px 26px 32px}.menu a{font-size:clamp(24px,7vw,36px);gap:12px}.menu a em{font-size:10px}
+.fechar{width:36px;height:36px;top:14px;right:16px}
+.hero2{min-height:84svh}
+.hero2-img{inset:0 0 0 30%;clip-path:none}
+.hero2-img img{object-fit:contain;object-position:right bottom;animation:heroSway 7s ease-in-out infinite alternate;image-rendering:auto}
+@keyframes heroSway{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+.hero2-arc{width:34vw;height:34vw;max-width:320px;max-height:320px;border-width:16px;left:-16vw;bottom:-12vw}
+.hero2-copy{padding:104px 20px 44px;max-width:420px}
+.hero2-copy h1{font-size:clamp(38px,11vw,68px);line-height:.95;margin:10px 0}
+.hero2-copy h1 span{-webkit-text-stroke:1.2px #141414}
+.hero2-copy p{font-size:13.5px;line-height:1.5;max-width:250px;padding:9px 11px;border-left-width:4px}
+.eyebrow{font-size:8.5px;letter-spacing:.3em}
+.hero2-tag{width:62px;height:62px;font-size:13px;right:14px;bottom:16px}
+.hero2-tag small{font-size:6.5px}
+.marquee{padding:9px 0}.marquee div{font-size:12px}
+section{padding:46px 0}.wrap{padding:0 18px;max-width:980px}
+h2{font-size:clamp(24px,6.5vw,38px);margin:8px 0 10px}
+.sub{font-size:13.5px;line-height:1.55}
+.rail{gap:12px;padding:22px 2px 16px}
+.mundo{flex:0 0 56%;max-width:230px;border-radius:18px;padding:11px;box-shadow:4px 4px 0 #141414}
+.mundo img{aspect-ratio:4/3;object-fit:contain}
+.mundo b{font-size:21px;margin-top:5px}.mundo span{font-size:12px}
+.filtros{gap:6px;margin:20px 0 18px}
+.filtros button{padding:7px 13px;font-size:9.5px}
+.grid{gap:20px 11px}
+.card{border-radius:16px;box-shadow:3px 3px 0 #141414}
+.card:hover{transform:translateY(-4px) rotate(0);box-shadow:5px 5px 0 #ff5a00}
+.cardimg{aspect-ratio:4/3.2}.cardimg img{object-fit:contain;padding:8px}
+.cardinfo{padding:11px 12px 13px}.cardinfo h3{font-size:14.5px}.cardinfo p{font-size:10.5px;margin:3px 0 8px}
+.cardrow b{font-size:12px}
+.btn{padding:10px 18px;font-size:10px}.btn.small{padding:7px 11px;font-size:8.5px}
+.ritmo-grid{gap:11px;margin-top:24px}.ritmo figure{border-radius:16px;padding:10px}
+.ritmo img{object-fit:contain;animation:shoeSway 3.4s ease-in-out infinite alternate}
+@keyframes shoeSway{to{transform:translateY(-6px)}}
+.ritmo figcaption{font-size:11px}
+.numeros{margin-top:30px}.numeros b{font-size:28px}
+footer{padding:40px 18px 30px}footer p{font-size:12px}
+main.pagina{padding:36px 0 56px}main.pagina h1{font-size:clamp(26px,7vw,38px)}
+.foto{border-radius:16px;box-shadow:4px 4px 0 #141414;aspect-ratio:4/3.4}
+.foto img{object-fit:contain;padding:12px}
+.preco{font-size:18px;margin:12px 0}
+input,select,textarea{padding:11px 13px;font-size:13.5px}
+img{image-rendering:auto}
+@media(max-width:760px){
+ .hero2{min-height:80svh}.hero2-img{inset:0 0 0 26%}
+ .hero2-copy{padding:92px 18px 36px}.hero2-copy h1{font-size:40px}.hero2-copy p{max-width:215px;font-size:12.5px}
+ .hero2-arc{width:40vw;height:40vw;border-width:12px;left:-22vw;bottom:-16vw}
+ section{padding:40px 0}.grid{grid-template-columns:repeat(2,1fr);gap:16px 10px}
+ .cardinfo h3{font-size:13.5px}.ritmo-grid{grid-template-columns:repeat(3,1fr);gap:8px}
+ .ritmo figure{padding:7px}.ritmo figcaption{font-size:8.5px;letter-spacing:.08em}
+ .mundo{flex-basis:52%}
+}
+@media(max-width:760px){
+ .hero2-img{inset:150px 0 0 36%}
+ .hero2-copy{padding:86px 18px 30px;max-width:300px}
+ .hero2-copy h1{font-size:36px}
+ .hero2-copy p{max-width:205px;background:rgba(246,239,227,.94)}
+ .hero2-tag{width:54px;height:54px;font-size:11px}
+}
+@media(min-width:761px){.hero2-img{inset:70px 0 0 42%}.hero2-copy{padding-top:120px}}
